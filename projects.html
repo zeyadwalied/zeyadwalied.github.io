@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -62,7 +62,7 @@
     <link rel="stylesheet" href="styles/effects.css?v=17">
     <link rel="stylesheet" href="styles/landing.css?v=24">
     <link rel="stylesheet" href="styles/about.css?v=16">
-    <link rel="stylesheet" href="styles/projects.css?v=16">
+    <link rel="stylesheet" href="styles/projects.css?v=17">
     <link rel="stylesheet" href="styles/contact.css?v=16">
     <link rel="stylesheet" href="styles/services.css?v=16">
 </head>
@@ -153,7 +153,32 @@
                 </div>
             
             <div class="projects-gallery-grid grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Project: WAVES — Deep Sea Digital Agency (newest, first) -->
+                <!-- Project: Tokyo Sushi (newest, first) -->
+                <div class="project-card project-page-card interactive-morph-card flex flex-col glass-panel rounded-xl overflow-hidden border border-gray-800 transition-colors duration-300 scroll-reveal hover-border-accent bg-dark-secondary bg-opacity-80">
+                    <div class="h-64 relative bg-gray-900 w-full group overflow-hidden cursor-pointer skeleton-img-wrapper" onclick="openVideoModal('-7cyS3wwijU')">
+                        <div class="skeleton"></div>
+                        <img data-src="https://img.youtube.com/vi/-7cyS3wwijU/maxresdefault.jpg" alt="Tokyo Sushi Full-Stack E-Commerce Website" class="w-full h-full object-cover transition duration-1000 group-hover:scale-110 group-hover:opacity-50">
+                        <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center relative shadow-lg">
+                                <svg class="w-8 h-8 text-dark ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                                <div class="absolute inset-0 rounded-full border-2 border-accent animate-ping opacity-75"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <span class="project-card-badge">Full-Stack E-Commerce</span>
+                        <h3 class="text-lg font-bold mb-3 text-accent leading-snug">Tokyo Sushi — Full-Stack Online Shop</h3>
+                        <p class="text-gray-400 text-sm flex-1">A full-stack Japanese sushi e-commerce platform blending luxury dark-crimson aesthetics with smooth GSAP animations, interactive menu browsing, and a seamless shopping cart experience.</p>
+                        <div class="project-card-actions flex gap-2 mt-8 w-full">
+                            <a href="https://sushi-web-eta.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-secondary flex-1 justify-center inline-flex items-center gap-2 group px-3 hover:border-[#10b981] hover:text-[#10b981] transition-colors" aria-label="Visit Tokyo Sushi Website">
+                                <svg class="w-5 h-5 transition-colors group-hover:text-[#10b981] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                                <span class="transition-colors group-hover:text-[#10b981] whitespace-nowrap text-sm">Website</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project: WAVES — Deep Sea Digital Agency -->
                 <div class="project-card project-page-card interactive-morph-card flex flex-col glass-panel rounded-xl overflow-hidden border border-gray-800 transition-colors duration-300 scroll-reveal hover-border-accent bg-dark-secondary bg-opacity-80">
                     <div class="h-64 relative bg-gray-900 w-full group overflow-hidden cursor-pointer skeleton-img-wrapper" onclick="openVideoModal('XJl6MPf9-SQ')">
                         <div class="skeleton"></div>
