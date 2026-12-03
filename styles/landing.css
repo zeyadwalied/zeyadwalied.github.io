@@ -1860,6 +1860,10 @@
 #featured-projects .text-center.my-24 {
     margin: clamp(2rem, 4vw, 3rem) 0 0 !important;
     text-align: center;
+    /* Keep the button above the preceding card's box-shadow — on mobile the
+       grid is one column and the shadow painted over the button. */
+    position: relative;
+    z-index: 2;
 }
 
 #featured-projects .text-center.my-24 .btn-secondary {
